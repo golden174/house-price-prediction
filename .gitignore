@@ -1,0 +1,13 @@
+.venv/
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.swp
+.idea/
+.vscode/
+catboost_info/
+/submission.csv
+/data/
